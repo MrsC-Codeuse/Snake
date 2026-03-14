@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game - HTML5</title>
+
+
+<!-- Lien vers le fichier CSS -->
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+
+<div class="game-container">
+
+    <header>
+        <h1>🐍 Snake Game</h1>
+    </header>
+
+    <section class="game-info">
+        <div class="score-box">
+            Score : <span id="score">0</span>
+        </div>
+    </section>
+
+    <main class="game-area">
+        <canvas id="gameCanvas" width="400" height="400">
+            Votre navigateur ne supporte pas le canvas HTML5.
+        </canvas>
+    </main>
+
+    <section class="controls">
+        <button id="restartBtn">Rejouer</button>
+    </section>
+
+    <footer class="instructions">
+        <p>Utilise les flèches du clavier pour déplacer le serpent</p>
+        <p>⬆️ Haut | ⬇️ Bas | ⬅️ Gauche | ➡️ Droite</p>
+    </footer>
+
+</div>
+
+<!-- Lien vers le fichier JavaScript -->
+<script src="index.js"></script>
+
+
+</body>
+</html>

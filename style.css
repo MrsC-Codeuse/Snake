@@ -1,0 +1,97 @@
+/* ===============================
+RESET DE BASE
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+/* ===============================
+STYLE GENERAL DE LA PAGE
+================================ */
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: #0f172a;
+color: white;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+/* ===============================
+CONTENEUR DU JEU
+================================ */
+.game-container {
+text-align: center;
+background: #111827;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* ===============================
+TITRE DU JEU
+================================ */
+h1 {
+margin-bottom: 15px;
+font-size: 32px;
+letter-spacing: 1px;
+}
+
+/* ===============================
+SCORE
+================================ */
+.score-box {
+font-size: 18px;
+margin-bottom: 15px;
+}
+
+/* ===============================
+ZONE DU JEU
+================================ */
+.game-area {
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+/* ===============================
+CANVAS DU JEU
+================================ */
+#gameCanvas {
+background-color: #020617;
+border: 3px solid #22c55e;
+border-radius: 6px;
+box-shadow: 0 0 15px #22c55e;
+}
+
+/* ===============================
+BOUTON REJOUER
+================================ */
+#restartBtn {
+margin-top: 15px;
+padding: 10px 20px;
+font-size: 16px;
+border: none;
+border-radius: 6px;
+background: #22c55e;
+color: white;
+cursor: pointer;
+transition: 0.3s;
+}
+
+#restartBtn:hover {
+background: #16a34a;
+}
+
+/* ===============================
+INSTRUCTIONS
+================================ */
+.instructions {
+margin-top: 15px;
+font-size: 14px;
+color: #9ca3af;
+}
